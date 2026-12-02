@@ -6,6 +6,7 @@
 .pnp.js
 
 dist
+originals
 
 # testing
 /coverage

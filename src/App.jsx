@@ -7,6 +7,7 @@ import ScrollToHash from './components/ScrollToHash';
 import Home from './pages/Home';
 import OutreachPage from './pages/OutreachPage';
 import Volunteer from './pages/Volunteer';
+import Gallery from './pages/Gallery';
 
 function NotFound() {
   return (
@@ -28,6 +29,8 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/outreach" element={<OutreachPage />} />
+          <Route path="/gallery" element={<Gallery />} />
+          <Route path="/gallery/:year" element={<Gallery />} />
           <Route path="/volunteer" element={<Volunteer />} />
           <Route path="*" element={<NotFound />} />
         </Routes>

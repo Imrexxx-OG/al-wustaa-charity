@@ -4,9 +4,9 @@ import { Link } from 'react-router-dom';
 const LINKS = [
   { to: '/outreach', label: 'Outreach 2026' },
   { to: '/#about', label: 'About' },
-  { to: '/#activities', label: 'Activities' },
+  { to: '/gallery', label: 'Gallery' },
   { to: '/volunteer', label: 'Volunteer' },
-  { to: '/#book-promo', label: 'Join Us' },
+  { to: '/#book-promo', label: 'Community' },
 ];
 
 function Header() {

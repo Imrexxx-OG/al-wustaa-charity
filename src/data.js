@@ -31,9 +31,9 @@ export const ACCOUNTS = [
 export const BANK = { name: 'Jaiz Bank', accountName: 'Al-Wustaa Charitable Foundation' };
 
 export const ACTIVITIES = [
-  { year: 2021, img: '/image1.jpg' },
-  { year: 2022, img: '/image2.jpg' },
-  { year: 2023, img: '/image3.jpg' },
-  { year: 2024, img: '/image4.jpg' },
-  { year: 2025, img: '/image5.jpeg' },
+  { year: 2021, cover: '001.jpg' },
+  { year: 2022, cover: '001.jpg' },
+  { year: 2023, cover: '001.jpg' },
+  { year: 2024, cover: '001.jpg' },
+  { year: 2025, cover: '001.jpg' },
 ];
