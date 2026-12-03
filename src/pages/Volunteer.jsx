@@ -23,12 +23,18 @@ export default function Volunteer() {
     return e;
   };
 
-  const submit = async (ev) => {
+    const submit = async (ev) => {
     ev.preventDefault();
     if (v.company) return; // honeypot: bots fill this hidden field
     const errs = validate();
     setErrors(errs);
-    if (Object.keys(errs).length) return;
+    const firstBad = Object.keys(errs)[0];
+    if (firstBad) {
+      const el = document.getElementById(firstBad);
+      el?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      el?.focus({ preventScroll: true });
+      return;
+    }
 
     const payload = { name: v.name.trim(), phone: v.phone.trim(), role: v.role, availability: v.slot, location: v.location.trim(), message: v.message.trim() };
 
