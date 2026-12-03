@@ -25,7 +25,7 @@ export default function Volunteer() {
 
     const submit = async (ev) => {
     ev.preventDefault();
-    if (v.company) return; // honeypot: bots fill this hidden field
+    if (ENDPOINT && v.company) return; // spam trap only matters when posting to a form service
     const errs = validate();
     setErrors(errs);
     const firstBad = Object.keys(errs)[0];
@@ -100,9 +100,10 @@ export default function Volunteer() {
         {field('location', 'Where are you based? (optional)', <input id="location" value={v.location} onChange={set('location')} autoComplete="address-level2" />)}
         {field('message', 'Anything else? (optional)', <textarea id="message" rows="3" value={v.message} onChange={set('message')} />)}
         <div className="hp" aria-hidden="true">
-          <label htmlFor="company">Company</label>
-          <input id="company" tabIndex="-1" autoComplete="off" value={v.company} onChange={set('company')} />
+          <label htmlFor="hp_check">Leave this empty</label>
+          <input id="hp_check" name="hp_check" tabIndex="-1" autoComplete="off" value={v.company} onChange={set('company')} />
         </div>
+
         {status === 'error' && <p className="error" role="alert">Something went wrong. Please try again or call {O.phones[0]}.</p>}
         <button className="btn btn-purple" type="submit" disabled={status === 'sending'}>
           {status === 'sending' ? 'Sending…' : ENDPOINT ? 'Submit sign-up' : 'Send via WhatsApp'}
