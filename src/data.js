@@ -17,7 +17,7 @@ export const OUTREACH = {
     { label: 'Day One', date: 'Saturday, 26 Dec', text: 'Free medical consultations and healthcare support for the community.' },
     { label: 'Day Two', date: 'Sunday, 27 Dec', text: 'Public lecture exploring the Five Major Legal Maxims and their role in healthcare and social responsibility.' },
   ],
-  whatsapp: '2348036267850', // first inquiry number in international format. Confirm it is on WhatsApp.
+  whatsapp: '2349032528161', // first inquiry number in international format. Confirm it is on WhatsApp.
   phones: ['08036267850', '08065799137', '07064501828'],
 };
 
